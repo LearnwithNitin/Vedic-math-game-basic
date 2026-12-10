@@ -2,6 +2,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>/* GoatCounter event helper */function gcEvent(p,t){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,title:t||p,event:true})}catch(e){}}</script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vedic Maths Speed Challenge</title>
@@ -435,7 +437,7 @@
     // 5. START OR RESTART THE GAME
     // ---------------------------------
 
-    function startGame() {
+    function startGame() {gcEvent('vedic-basic-started','Vedic Basic started');
       prepareAudio();
 
       clearInterval(timer);
@@ -606,7 +608,7 @@
     // 9. FINAL SCORE AND CHAMPION TITLE
     // ---------------------------------
 
-    function endGame() {
+    function endGame() {gcEvent('vedic-basic-completed','Vedic Basic completed');
       clearInterval(timer);
       clearTimeout(nextQuestionTimer);
 
@@ -652,5 +654,7 @@
     startBtn.addEventListener("click", startGame);
     playAgainBtn.addEventListener("click", startGame);
   </script>
+<script data-goatcounter="https://learnwithnitin.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
