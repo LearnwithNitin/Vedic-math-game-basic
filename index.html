@@ -193,6 +193,13 @@
       margin-top: 20px;
     }
 
+    .class-invite { background: #0b2a86; color: #fff; border-bottom: 4px solid #fbb90b; border-radius: 14px; padding: 20px 18px; margin: 18px 0; font-family: "LWN Nunito", Nunito, system-ui, sans-serif; }
+    .class-invite h3 { font: 800 24px/1.2 "LWN Baloo", "Baloo 2", system-ui, sans-serif; margin: 0 0 8px; }
+    .class-invite p { margin: 0 0 10px; font-size: 17px; line-height: 1.45; }
+    .invite-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; margin: 4px 0 12px; border-radius: 12px; background: #fbb90b; color: #0b2a86; font-weight: 800; font-size: 18px; text-decoration: none; }
+    .invite-btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+    .class-invite .invite-small { font-size: 14px; margin: 0; }
+
     @media (max-width: 480px) {
       body {
         padding: 10px;
@@ -352,6 +359,13 @@ window.LWNCert={box:boxHTML,mount:mount,open:open};
       <div id="finalScore">Your score: 0 / 100</div>
       <p id="championMessage"></p>
       <button class="main-btn" id="playAgainBtn" type="button">🔄 Play Again</button>
+      <div class="class-invite">
+        <h3>For parents: a free live class</h3>
+        <p>If your child enjoyed this game, join a free 30-minute online Vedic maths class with LearnwithNitin.</p>
+        <p><strong>Saturdays and Sundays, afternoon and evening.</strong></p>
+        <a class="invite-btn" href="https://m.me/LearnwithNJ" target="_blank" rel="noopener" onclick="gcEvent('class-invite-clicked','Free Vedic maths class: message button clicked')">Message us for a time</a>
+        <p class="invite-small">Opens Messenger for the LearnwithNitin Facebook page. Parents, please send the message yourselves.</p>
+      </div>
     </div>
 
     <p class="note">Made for young maths champions • Works offline • No personal details needed</p>
@@ -762,5 +776,6 @@ window.LWNCert={box:boxHTML,mount:mount,open:open};
   </script>
 <script data-goatcounter="https://learnwithnitin.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<script defer src="https://learnwithnitin.github.io/assets/lwn-more.js"></script>
 </body>
 </html>
